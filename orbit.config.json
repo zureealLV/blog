@@ -1,6 +1,6 @@
 {
 	"repository": "https://github.com/zureealLV/ORBIT.git",
-	"revision": "064ced54fef1ed648cba438bd347a5b1afade49f",
+	"revision": "4fb4b0cb0762e69ec63d13c12951d142c6d0a727",
 	"appBase": "/orbit/",
 	"apiBase": "/api/orbit/"
 }
